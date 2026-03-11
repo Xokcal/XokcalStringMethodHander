@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="xk-string-utils-1.0.1:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/xk_string_utils_1_0_1_jar2</output-path>
+    <root id="archive" name="xk-string-utils-1.0.0.jar">
+      <element id="module-output" name="xk-string-utils-1.0.0" />
+    </root>
+  </artifact>
+</component>
